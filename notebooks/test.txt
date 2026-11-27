@@ -1,0 +1,11 @@
+three things to look at in the data file is 
+column names: what info is avabilable
+rows: does one sale record represent 
+data types: types of columns text, numbers, dates or prices in etc
+
+Your first analyst questions
+Think about what we'd want to learn from this dataset:
+- Which products generate the most revenue?
+- Which regions have the highest sales?
+- Which months have the most orders?
+- What's the average order value?
