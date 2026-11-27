@@ -1,0 +1,301 @@
+order_id,order_date,product,category,quantity,unit_price,region,revenue
+ORD0001,2025-02-02,Keyboard,Electronics,1,149.99,Midwest,149.99
+ORD0002,2025-10-10,USB Hub,Office,1,29.99,Southeast,29.99
+ORD0003,2025-08-27,Laptop Stand,Office,2,149.99,Northeast,299.98
+ORD0004,2025-06-10,Webcam,Accessories,5,89.99,Southeast,449.95
+ORD0005,2025-06-08,Monitor,Office,3,49.99,Midwest,149.97
+ORD0006,2025-11-10,Laptop Stand,Electronics,4,149.99,Northeast,599.96
+ORD0007,2025-02-01,Wireless Mouse,Accessories,3,49.99,West,149.97
+ORD0008,2025-09-12,Monitor,Electronics,1,89.99,Southeast,89.99
+ORD0009,2025-03-15,Wireless Mouse,Office,2,19.99,West,39.98
+ORD0010,2025-02-04,Laptop Stand,Office,1,149.99,Midwest,149.99
+ORD0011,2025-07-12,Monitor,Office,4,49.99,Southeast,199.96
+ORD0012,2025-12-23,USB Hub,Electronics,1,89.99,Northeast,89.99
+ORD0013,2025-09-26,Laptop Stand,Office,2,29.99,Midwest,59.98
+ORD0014,2025-10-05,Wireless Mouse,Electronics,5,149.99,Southeast,749.95
+ORD0015,2025-09-19,Wireless Mouse,Office,3,12.99,Northeast,38.97
+ORD0016,2025-10-14,Monitor,Electronics,3,12.99,West,38.97
+ORD0017,2025-07-07,USB Hub,Accessories,3,49.99,Southeast,149.97
+ORD0018,2025-02-16,USB Hub,Accessories,4,89.99,Northeast,359.96
+ORD0019,2025-11-03,Webcam,Accessories,2,89.99,Southeast,179.98
+ORD0020,2025-06-14,USB Hub,Accessories,4,29.99,Southeast,119.96
+ORD0021,2025-07-02,Wireless Mouse,Electronics,5,49.99,West,249.95
+ORD0022,2025-05-16,Laptop Stand,Electronics,3,49.99,Midwest,149.97
+ORD0023,2025-03-08,Monitor,Accessories,3,149.99,Northeast,449.97
+ORD0024,2025-12-05,Webcam,Electronics,1,49.99,Northeast,49.99
+ORD0025,2025-10-13,Webcam,Electronics,2,29.99,Midwest,59.98
+ORD0026,2025-08-24,Wireless Mouse,Accessories,5,149.99,Northeast,749.95
+ORD0027,2025-05-27,Wireless Mouse,Electronics,3,12.99,Southeast,38.97
+ORD0028,2025-10-28,Laptop Stand,Electronics,2,149.99,Northeast,299.98
+ORD0029,2025-07-19,Laptop Stand,Electronics,3,12.99,Northeast,38.97
+ORD0030,2025-06-11,Monitor,Electronics,3,19.99,West,59.97
+ORD0031,2025-06-14,Monitor,Office,3,89.99,Northeast,269.97
+ORD0032,2025-03-24,Keyboard,Accessories,4,89.99,Northeast,359.96
+ORD0033,2025-02-03,Wireless Mouse,Electronics,2,149.99,West,299.98
+ORD0034,2025-07-22,USB Hub,Electronics,4,89.99,Northeast,359.96
+ORD0035,2025-11-21,Keyboard,Accessories,3,49.99,West,149.97
+ORD0036,2025-01-24,USB Hub,Office,5,29.99,Northeast,149.95
+ORD0037,2025-11-10,Webcam,Accessories,1,12.99,Northeast,12.99
+ORD0038,2025-10-30,Wireless Mouse,Accessories,1,12.99,Northeast,12.99
+ORD0039,2025-04-12,Wireless Mouse,Office,3,19.99,Midwest,59.97
+ORD0040,2025-08-19,Webcam,Office,3,12.99,Midwest,38.97
+ORD0041,2025-03-02,Monitor,Office,4,49.99,Southeast,199.96
+ORD0042,2025-10-04,Wireless Mouse,Office,3,89.99,Northeast,269.97
+ORD0043,2025-09-13,Monitor,Office,5,149.99,Northeast,749.95
+ORD0044,2025-05-10,Monitor,Electronics,3,29.99,Midwest,89.97
+ORD0045,2025-01-25,Webcam,Office,1,149.99,Northeast,149.99
+ORD0046,2025-12-21,Wireless Mouse,Accessories,1,149.99,Midwest,149.99
+ORD0047,2025-06-12,Webcam,Electronics,5,149.99,Midwest,749.95
+ORD0048,2025-11-22,Webcam,Electronics,1,29.99,West,29.99
+ORD0049,2025-09-05,Wireless Mouse,Office,5,19.99,Southeast,99.95
+ORD0050,2025-10-12,Laptop Stand,Office,2,149.99,Northeast,299.98
+ORD0051,2025-10-05,Monitor,Electronics,1,19.99,Southeast,19.99
+ORD0052,2025-03-13,Laptop Stand,Electronics,2,29.99,West,59.98
+ORD0053,2025-05-13,Wireless Mouse,Accessories,4,12.99,Midwest,51.96
+ORD0054,2025-06-20,Keyboard,Office,3,89.99,Midwest,269.97
+ORD0055,2025-07-01,Webcam,Electronics,4,49.99,Southeast,199.96
+ORD0056,2025-01-16,Webcam,Electronics,4,12.99,Northeast,51.96
+ORD0057,2025-07-19,Laptop Stand,Office,3,19.99,West,59.97
+ORD0058,2025-02-26,Webcam,Electronics,4,49.99,West,199.96
+ORD0059,2025-09-29,Laptop Stand,Accessories,5,49.99,West,249.95
+ORD0060,2025-09-07,USB Hub,Accessories,3,89.99,West,269.97
+ORD0061,2025-12-03,Webcam,Accessories,1,19.99,Southeast,19.99
+ORD0062,2025-09-29,Webcam,Office,3,149.99,Southeast,449.97
+ORD0063,2025-05-14,Wireless Mouse,Accessories,5,29.99,Northeast,149.95
+ORD0064,2025-12-20,Webcam,Accessories,2,89.99,West,179.98
+ORD0065,2025-05-30,Laptop Stand,Electronics,5,19.99,Midwest,99.95
+ORD0066,2025-04-29,Monitor,Office,3,12.99,Southeast,38.97
+ORD0067,2025-11-27,Keyboard,Electronics,4,12.99,West,51.96
+ORD0068,2025-05-16,Wireless Mouse,Office,2,29.99,Midwest,59.98
+ORD0069,2025-01-28,Laptop Stand,Office,5,149.99,West,749.95
+ORD0070,2025-06-21,USB Hub,Accessories,1,12.99,West,12.99
+ORD0071,2025-10-18,Keyboard,Office,2,29.99,Northeast,59.98
+ORD0072,2025-03-11,Monitor,Electronics,3,12.99,Southeast,38.97
+ORD0073,2025-06-18,Keyboard,Electronics,3,149.99,Midwest,449.97
+ORD0074,2025-02-17,Keyboard,Accessories,3,89.99,West,269.97
+ORD0075,2025-09-08,Webcam,Electronics,1,89.99,Northeast,89.99
+ORD0076,2025-06-23,Laptop Stand,Office,2,89.99,Southeast,179.98
+ORD0077,2025-05-01,USB Hub,Electronics,1,49.99,Midwest,49.99
+ORD0078,2025-03-24,USB Hub,Accessories,3,89.99,West,269.97
+ORD0079,2025-07-26,Keyboard,Electronics,2,12.99,Northeast,25.98
+ORD0080,2025-09-02,Wireless Mouse,Office,3,149.99,Midwest,449.97
+ORD0081,2025-12-10,Laptop Stand,Office,3,89.99,Southeast,269.97
+ORD0082,2025-06-09,Webcam,Accessories,4,89.99,Northeast,359.96
+ORD0083,2025-02-28,Webcam,Office,3,29.99,Midwest,89.97
+ORD0084,2025-10-31,Wireless Mouse,Office,4,89.99,Southeast,359.96
+ORD0085,2025-08-18,Laptop Stand,Accessories,3,29.99,Midwest,89.97
+ORD0086,2025-09-13,Laptop Stand,Office,4,12.99,Southeast,51.96
+ORD0087,2025-02-05,Laptop Stand,Electronics,4,149.99,West,599.96
+ORD0088,2025-04-25,USB Hub,Electronics,2,19.99,Northeast,39.98
+ORD0089,2025-10-08,Webcam,Electronics,2,12.99,West,25.98
+ORD0090,2025-10-31,Laptop Stand,Office,4,49.99,Northeast,199.96
+ORD0091,2025-06-08,USB Hub,Office,2,19.99,Midwest,39.98
+ORD0092,2025-10-21,Wireless Mouse,Office,3,149.99,Southeast,449.97
+ORD0093,2025-11-04,Keyboard,Office,1,29.99,Southeast,29.99
+ORD0094,2025-05-22,Monitor,Office,3,12.99,Northeast,38.97
+ORD0095,2025-11-24,USB Hub,Accessories,3,149.99,Midwest,449.97
+ORD0096,2025-04-16,Webcam,Accessories,4,49.99,Northeast,199.96
+ORD0097,2025-03-29,Laptop Stand,Office,3,19.99,Midwest,59.97
+ORD0098,2025-09-07,Wireless Mouse,Electronics,2,89.99,Midwest,179.98
+ORD0099,2025-08-21,Wireless Mouse,Accessories,5,49.99,West,249.95
+ORD0100,2025-02-21,Wireless Mouse,Accessories,3,12.99,Midwest,38.97
+ORD0101,2025-10-31,Webcam,Electronics,5,89.99,Southeast,449.95
+ORD0102,2025-03-14,USB Hub,Electronics,4,29.99,Midwest,119.96
+ORD0103,2025-10-21,Wireless Mouse,Accessories,3,89.99,West,269.97
+ORD0104,2025-01-03,Webcam,Accessories,5,149.99,Southeast,749.95
+ORD0105,2025-10-18,Keyboard,Accessories,1,49.99,Northeast,49.99
+ORD0106,2025-10-15,Monitor,Electronics,5,89.99,West,449.95
+ORD0107,2025-10-12,Keyboard,Accessories,5,19.99,Northeast,99.95
+ORD0108,2025-08-31,Laptop Stand,Electronics,3,19.99,Midwest,59.97
+ORD0109,2025-06-22,Webcam,Electronics,4,29.99,Northeast,119.96
+ORD0110,2025-09-15,Laptop Stand,Electronics,3,149.99,Northeast,449.97
+ORD0111,2025-04-12,Wireless Mouse,Office,2,49.99,West,99.98
+ORD0112,2025-10-12,Wireless Mouse,Electronics,4,29.99,Northeast,119.96
+ORD0113,2025-07-22,Wireless Mouse,Office,2,89.99,Midwest,179.98
+ORD0114,2025-06-17,Laptop Stand,Office,2,149.99,Midwest,299.98
+ORD0115,2025-07-04,Laptop Stand,Office,3,149.99,Northeast,449.97
+ORD0116,2025-07-27,USB Hub,Office,5,19.99,Northeast,99.95
+ORD0117,2025-01-14,Webcam,Electronics,2,89.99,West,179.98
+ORD0118,2025-02-21,Laptop Stand,Electronics,3,49.99,Midwest,149.97
+ORD0119,2025-03-31,Wireless Mouse,Accessories,1,29.99,Northeast,29.99
+ORD0120,2025-02-11,Monitor,Electronics,1,29.99,West,29.99
+ORD0121,2025-06-10,Webcam,Accessories,1,12.99,Southeast,12.99
+ORD0122,2025-09-01,USB Hub,Office,1,19.99,Northeast,19.99
+ORD0123,2025-08-27,USB Hub,Office,5,49.99,West,249.95
+ORD0124,2025-06-21,Monitor,Accessories,5,149.99,Northeast,749.95
+ORD0125,2025-11-09,Keyboard,Office,5,149.99,Midwest,749.95
+ORD0126,2025-07-26,Wireless Mouse,Accessories,1,19.99,West,19.99
+ORD0127,2025-01-29,Webcam,Office,1,89.99,Midwest,89.99
+ORD0128,2025-10-07,USB Hub,Accessories,2,12.99,Midwest,25.98
+ORD0129,2025-07-29,Laptop Stand,Electronics,3,89.99,Southeast,269.97
+ORD0130,2025-08-20,USB Hub,Electronics,2,29.99,Northeast,59.98
+ORD0131,2025-07-26,Laptop Stand,Office,3,29.99,Midwest,89.97
+ORD0132,2025-07-22,USB Hub,Electronics,1,89.99,West,89.99
+ORD0133,2025-02-03,USB Hub,Office,4,29.99,Northeast,119.96
+ORD0134,2025-07-24,Laptop Stand,Office,2,89.99,West,179.98
+ORD0135,2025-10-18,Keyboard,Accessories,1,49.99,Southeast,49.99
+ORD0136,2025-04-21,Laptop Stand,Office,4,149.99,Midwest,599.96
+ORD0137,2025-08-09,Monitor,Office,5,49.99,Northeast,249.95
+ORD0138,2025-01-12,Webcam,Electronics,1,19.99,Midwest,19.99
+ORD0139,2025-05-07,Laptop Stand,Office,3,89.99,Northeast,269.97
+ORD0140,2025-06-09,Keyboard,Office,5,29.99,Southeast,149.95
+ORD0141,2025-12-25,Webcam,Office,4,49.99,Midwest,199.96
+ORD0142,2025-03-20,Wireless Mouse,Office,5,12.99,Northeast,64.95
+ORD0143,2025-04-11,Laptop Stand,Electronics,3,12.99,Southeast,38.97
+ORD0144,2025-05-30,Keyboard,Accessories,2,49.99,Midwest,99.98
+ORD0145,2025-12-29,Monitor,Office,4,19.99,Northeast,79.96
+ORD0146,2025-11-08,Monitor,Electronics,1,149.99,Southeast,149.99
+ORD0147,2025-01-13,Wireless Mouse,Electronics,2,149.99,Southeast,299.98
+ORD0148,2025-03-27,Webcam,Accessories,4,89.99,Midwest,359.96
+ORD0149,2025-10-27,Monitor,Accessories,4,89.99,West,359.96
+ORD0150,2025-01-22,Wireless Mouse,Accessories,1,49.99,West,49.99
+ORD0151,2025-11-09,Webcam,Office,3,12.99,Northeast,38.97
+ORD0152,2025-04-13,Webcam,Accessories,2,29.99,Northeast,59.98
+ORD0153,2025-12-01,Keyboard,Accessories,3,29.99,Northeast,89.97
+ORD0154,2025-04-18,Laptop Stand,Office,5,149.99,Midwest,749.95
+ORD0155,2025-06-08,Monitor,Electronics,1,19.99,Northeast,19.99
+ORD0156,2025-08-30,Monitor,Electronics,5,29.99,Northeast,149.95
+ORD0157,2025-02-16,Laptop Stand,Office,3,29.99,West,89.97
+ORD0158,2025-07-23,Monitor,Electronics,4,12.99,West,51.96
+ORD0159,2025-07-04,Webcam,Accessories,3,12.99,West,38.97
+ORD0160,2025-10-14,Laptop Stand,Office,2,29.99,Southeast,59.98
+ORD0161,2025-12-30,USB Hub,Accessories,4,12.99,Midwest,51.96
+ORD0162,2025-08-31,Laptop Stand,Electronics,4,12.99,Midwest,51.96
+ORD0163,2025-05-30,USB Hub,Office,1,29.99,Northeast,29.99
+ORD0164,2025-05-29,Keyboard,Office,4,19.99,Midwest,79.96
+ORD0165,2025-06-02,Laptop Stand,Electronics,4,49.99,Midwest,199.96
+ORD0166,2025-10-25,Webcam,Office,2,12.99,Southeast,25.98
+ORD0167,2025-04-28,Laptop Stand,Electronics,5,19.99,West,99.95
+ORD0168,2025-03-02,Monitor,Electronics,4,29.99,Midwest,119.96
+ORD0169,2025-05-03,Wireless Mouse,Accessories,2,149.99,Midwest,299.98
+ORD0170,2025-01-09,Webcam,Electronics,1,49.99,Midwest,49.99
+ORD0171,2025-02-08,USB Hub,Electronics,4,149.99,West,599.96
+ORD0172,2025-02-02,USB Hub,Office,2,29.99,Midwest,59.98
+ORD0173,2025-10-09,Keyboard,Accessories,4,29.99,Southeast,119.96
+ORD0174,2025-09-21,Keyboard,Office,3,29.99,West,89.97
+ORD0175,2025-09-12,Monitor,Office,3,149.99,Midwest,449.97
+ORD0176,2025-06-18,USB Hub,Office,1,149.99,West,149.99
+ORD0177,2025-09-19,Webcam,Electronics,4,149.99,Northeast,599.96
+ORD0178,2025-02-28,Laptop Stand,Accessories,1,89.99,Southeast,89.99
+ORD0179,2025-11-25,Monitor,Accessories,3,49.99,West,149.97
+ORD0180,2025-07-02,Laptop Stand,Office,5,49.99,Midwest,249.95
+ORD0181,2025-12-09,Wireless Mouse,Office,5,149.99,West,749.95
+ORD0182,2025-02-25,USB Hub,Electronics,5,19.99,Northeast,99.95
+ORD0183,2025-07-01,Wireless Mouse,Accessories,5,29.99,Northeast,149.95
+ORD0184,2025-09-12,USB Hub,Accessories,3,149.99,West,449.97
+ORD0185,2025-06-30,Keyboard,Electronics,2,29.99,Southeast,59.98
+ORD0186,2025-06-12,Wireless Mouse,Electronics,5,19.99,Midwest,99.95
+ORD0187,2025-03-02,Keyboard,Accessories,5,49.99,Southeast,249.95
+ORD0188,2025-05-20,Monitor,Office,5,19.99,Southeast,99.95
+ORD0189,2025-03-29,USB Hub,Electronics,4,149.99,West,599.96
+ORD0190,2025-04-21,Monitor,Accessories,1,149.99,Northeast,149.99
+ORD0191,2025-09-07,Webcam,Accessories,3,19.99,West,59.97
+ORD0192,2025-08-19,Webcam,Electronics,3,49.99,West,149.97
+ORD0193,2025-08-10,USB Hub,Office,5,149.99,Midwest,749.95
+ORD0194,2025-05-13,Monitor,Office,2,89.99,Southeast,179.98
+ORD0195,2025-12-17,Wireless Mouse,Electronics,2,19.99,Northeast,39.98
+ORD0196,2025-02-01,Keyboard,Accessories,1,49.99,Midwest,49.99
+ORD0197,2025-05-06,Laptop Stand,Office,5,49.99,Southeast,249.95
+ORD0198,2025-02-13,Keyboard,Electronics,4,49.99,Northeast,199.96
+ORD0199,2025-05-04,Webcam,Accessories,1,12.99,Southeast,12.99
+ORD0200,2025-12-18,Keyboard,Electronics,3,19.99,West,59.97
+ORD0201,2025-05-14,Laptop Stand,Accessories,3,149.99,Southeast,449.97
+ORD0202,2025-11-28,Monitor,Accessories,3,19.99,Northeast,59.97
+ORD0203,2025-06-30,Webcam,Electronics,5,19.99,Midwest,99.95
+ORD0204,2025-09-13,Webcam,Office,1,19.99,Northeast,19.99
+ORD0205,2025-06-16,Wireless Mouse,Office,2,19.99,West,39.98
+ORD0206,2025-04-08,Keyboard,Office,1,12.99,West,12.99
+ORD0207,2025-10-06,Monitor,Electronics,2,29.99,West,59.98
+ORD0208,2025-12-20,Wireless Mouse,Accessories,5,149.99,West,749.95
+ORD0209,2025-04-07,Wireless Mouse,Electronics,5,12.99,Northeast,64.95
+ORD0210,2025-10-12,Wireless Mouse,Office,1,19.99,Northeast,19.99
+ORD0211,2025-04-06,Webcam,Accessories,4,12.99,Southeast,51.96
+ORD0212,2025-09-19,USB Hub,Office,2,49.99,Southeast,99.98
+ORD0213,2025-10-15,Webcam,Office,1,19.99,West,19.99
+ORD0214,2025-06-14,USB Hub,Accessories,2,89.99,Midwest,179.98
+ORD0215,2025-09-26,Webcam,Office,1,49.99,Midwest,49.99
+ORD0216,2025-04-10,Laptop Stand,Office,3,89.99,West,269.97
+ORD0217,2025-01-29,Webcam,Accessories,5,49.99,Midwest,249.95
+ORD0218,2025-02-05,Laptop Stand,Accessories,3,29.99,Southeast,89.97
+ORD0219,2025-06-13,Keyboard,Electronics,4,149.99,Southeast,599.96
+ORD0220,2025-11-26,Monitor,Office,3,29.99,Midwest,89.97
+ORD0221,2025-02-16,Keyboard,Accessories,1,149.99,Northeast,149.99
+ORD0222,2025-06-16,Laptop Stand,Electronics,1,149.99,Midwest,149.99
+ORD0223,2025-09-14,Wireless Mouse,Accessories,2,49.99,Midwest,99.98
+ORD0224,2025-03-15,USB Hub,Electronics,2,89.99,Midwest,179.98
+ORD0225,2025-09-21,Wireless Mouse,Electronics,5,19.99,Midwest,99.95
+ORD0226,2025-04-22,Wireless Mouse,Accessories,5,89.99,West,449.95
+ORD0227,2025-10-23,Webcam,Office,5,89.99,West,449.95
+ORD0228,2025-07-31,Laptop Stand,Office,4,149.99,Midwest,599.96
+ORD0229,2025-07-19,Webcam,Office,3,19.99,Southeast,59.97
+ORD0230,2025-03-06,Webcam,Accessories,4,89.99,Northeast,359.96
+ORD0231,2025-06-19,Monitor,Accessories,3,29.99,West,89.97
+ORD0232,2025-11-09,Laptop Stand,Accessories,4,19.99,West,79.96
+ORD0233,2025-01-08,Laptop Stand,Electronics,4,19.99,Midwest,79.96
+ORD0234,2025-10-04,Wireless Mouse,Accessories,4,49.99,West,199.96
+ORD0235,2025-06-29,Monitor,Office,4,19.99,West,79.96
+ORD0236,2025-09-20,Laptop Stand,Office,1,12.99,West,12.99
+ORD0237,2025-08-31,Keyboard,Office,4,29.99,Midwest,119.96
+ORD0238,2025-06-07,Laptop Stand,Accessories,2,49.99,Northeast,99.98
+ORD0239,2025-04-23,Monitor,Accessories,4,19.99,Northeast,79.96
+ORD0240,2025-08-17,Laptop Stand,Office,3,149.99,Northeast,449.97
+ORD0241,2025-02-21,USB Hub,Accessories,5,89.99,Southeast,449.95
+ORD0242,2025-08-02,Laptop Stand,Electronics,2,49.99,Midwest,99.98
+ORD0243,2025-02-04,Wireless Mouse,Office,5,149.99,Southeast,749.95
+ORD0244,2025-08-26,Wireless Mouse,Accessories,5,29.99,Northeast,149.95
+ORD0245,2025-08-18,USB Hub,Accessories,2,12.99,Northeast,25.98
+ORD0246,2025-01-31,Laptop Stand,Accessories,3,12.99,West,38.97
+ORD0247,2025-10-04,Keyboard,Accessories,3,149.99,West,449.97
+ORD0248,2025-06-01,Monitor,Accessories,4,149.99,Southeast,599.96
+ORD0249,2025-10-15,Monitor,Office,4,89.99,West,359.96
+ORD0250,2025-01-16,USB Hub,Electronics,5,12.99,Midwest,64.95
+ORD0251,2025-03-07,USB Hub,Office,2,19.99,West,39.98
+ORD0252,2025-06-30,Keyboard,Office,3,12.99,West,38.97
+ORD0253,2025-03-10,USB Hub,Office,3,12.99,Midwest,38.97
+ORD0254,2025-05-01,Wireless Mouse,Accessories,5,19.99,Southeast,99.95
+ORD0255,2025-08-30,Webcam,Accessories,2,49.99,Midwest,99.98
+ORD0256,2025-02-22,Monitor,Office,3,12.99,Southeast,38.97
+ORD0257,2025-09-05,USB Hub,Accessories,1,149.99,Southeast,149.99
+ORD0258,2025-02-07,Webcam,Accessories,5,29.99,Midwest,149.95
+ORD0259,2025-03-05,USB Hub,Office,2,19.99,Midwest,39.98
+ORD0260,2025-08-03,Webcam,Office,2,49.99,Midwest,99.98
+ORD0261,2025-10-17,Monitor,Office,3,89.99,Southeast,269.97
+ORD0262,2025-03-04,Laptop Stand,Office,3,19.99,Southeast,59.97
+ORD0263,2025-04-20,Keyboard,Accessories,5,12.99,Northeast,64.95
+ORD0264,2025-12-04,Wireless Mouse,Office,3,12.99,Midwest,38.97
+ORD0265,2025-12-28,Webcam,Office,3,149.99,Midwest,449.97
+ORD0266,2025-08-01,Wireless Mouse,Office,1,12.99,West,12.99
+ORD0267,2025-06-13,Wireless Mouse,Office,1,49.99,Midwest,49.99
+ORD0268,2025-05-07,Wireless Mouse,Office,2,29.99,Southeast,59.98
+ORD0269,2025-08-12,Monitor,Electronics,5,89.99,Northeast,449.95
+ORD0270,2025-08-04,Monitor,Accessories,5,12.99,Northeast,64.95
+ORD0271,2025-04-18,Webcam,Electronics,4,149.99,Southeast,599.96
+ORD0272,2025-01-09,Keyboard,Accessories,4,89.99,Southeast,359.96
+ORD0273,2025-02-25,Wireless Mouse,Accessories,2,29.99,Southeast,59.98
+ORD0274,2025-12-16,Laptop Stand,Accessories,1,19.99,Southeast,19.99
+ORD0275,2025-06-02,Laptop Stand,Office,1,149.99,West,149.99
+ORD0276,2025-06-26,Keyboard,Electronics,2,19.99,Northeast,39.98
+ORD0277,2025-06-20,Webcam,Electronics,2,29.99,Southeast,59.98
+ORD0278,2025-10-13,Monitor,Office,1,29.99,Northeast,29.99
+ORD0279,2025-01-24,Webcam,Electronics,2,19.99,Southeast,39.98
+ORD0280,2025-01-31,Laptop Stand,Electronics,1,29.99,Midwest,29.99
+ORD0281,2025-04-11,Laptop Stand,Accessories,4,12.99,Northeast,51.96
+ORD0282,2025-06-27,Webcam,Office,5,12.99,Southeast,64.95
+ORD0283,2025-09-02,Laptop Stand,Electronics,4,19.99,Northeast,79.96
+ORD0284,2025-06-29,Laptop Stand,Accessories,3,12.99,West,38.97
+ORD0285,2025-06-11,Keyboard,Office,3,29.99,Midwest,89.97
+ORD0286,2025-12-09,Webcam,Office,2,149.99,Northeast,299.98
+ORD0287,2025-02-28,USB Hub,Accessories,1,12.99,Northeast,12.99
+ORD0288,2025-07-28,Laptop Stand,Accessories,3,12.99,Northeast,38.97
+ORD0289,2025-07-17,Webcam,Accessories,3,12.99,Southeast,38.97
+ORD0290,2025-06-22,Webcam,Accessories,1,49.99,West,49.99
+ORD0291,2025-10-22,USB Hub,Accessories,3,19.99,Midwest,59.97
+ORD0292,2025-04-08,Webcam,Office,2,29.99,West,59.98
+ORD0293,2025-12-15,Wireless Mouse,Electronics,1,12.99,Southeast,12.99
+ORD0294,2025-05-02,Webcam,Office,4,19.99,Southeast,79.96
+ORD0295,2025-07-18,Wireless Mouse,Office,3,29.99,Southeast,89.97
+ORD0296,2025-07-10,USB Hub,Electronics,4,29.99,Northeast,119.96
+ORD0297,2025-11-07,Monitor,Electronics,4,49.99,West,199.96
+ORD0298,2025-06-10,USB Hub,Accessories,5,89.99,Northeast,449.95
+ORD0299,2025-04-14,Monitor,Accessories,5,29.99,Southeast,149.95
+ORD0300,2025-01-08,Monitor,Electronics,4,149.99,Midwest,599.96
