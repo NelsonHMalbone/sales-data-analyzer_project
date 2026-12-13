@@ -29,6 +29,10 @@ average_revenue = sale_file["revenue"].mean()
 highest_order = sale_file["revenue"].max()
 lowest_order = sale_file["revenue"].min()
 
-print(highest_order)
-print(lowest_order)
+#print(highest_order)
+#print(lowest_order)
+
+# rev by product task
+product_rev_grouped = sale_file.groupby("product")["revenue"].sum()
+#print(product_rev_grouped)
 
