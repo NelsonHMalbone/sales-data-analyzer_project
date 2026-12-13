@@ -63,8 +63,11 @@ sort_monthly_rev = grouping_month_values.sort_values(ascending=False)
 #print(sort_monthly_rev)
 
 # CREATING THE VIS THE CHARTS NOW
+
+# sort_products_rev bar chart
 plt.figure(figsize=(12,10))
 plt.title("Total Revenue by Product")
+plt.bar(sort_products_rev.index, sort_products_rev.values)
 plt.xlabel("Product")
 plt.ylabel("Revenue")
 plt.show
