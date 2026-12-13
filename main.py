@@ -38,4 +38,11 @@ total_rev_product = sale_file.groupby("product")["revenue"].sum()
 
 # sorting values from highest to lowest 
 sort_products_rev = total_rev_product.sort_values(ascending=False)
-print(sort_products_rev)
+#print(sort_products_rev)
+
+# revenne by category 
+category_rev_group = sale_file.groupby("category")["revenue"].sum()
+print(category_rev_group)
+
+sort_category_rev = category_rev_group.sort_values(ascending=False)
+print(sort_category_rev)
