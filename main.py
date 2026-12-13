@@ -42,7 +42,14 @@ sort_products_rev = total_rev_product.sort_values(ascending=False)
 
 # revenne by category 
 category_rev_group = sale_file.groupby("category")["revenue"].sum()
-print(category_rev_group)
+#print(category_rev_group)
 
 sort_category_rev = category_rev_group.sort_values(ascending=False)
-print(sort_category_rev)
+#print(sort_category_rev)
+
+# revenue by region
+rev_region_group = sale_file.groupby("region")["revenue"].sum()
+print(rev_region_group)
+
+sort_region_rev = rev_region_group.sort_values(ascending=False)
+print(sort_region_rev)
