@@ -13,4 +13,10 @@ sale_file_shape = sale_file.shape
 sale_file["order_date"] = pd.to_datetime(sale_file["order_date"])
 
 # verify conversion 
-print(sale_file.head().info())
+#print(sale_file.head().info())
+
+# organizing the data 
+#calculating total rev 
+
+total_revenue = sale_file["revenue"].sum()
+#print(total_revenue)
