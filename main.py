@@ -49,7 +49,15 @@ sort_category_rev = category_rev_group.sort_values(ascending=False)
 
 # revenue by region
 rev_region_group = sale_file.groupby("region")["revenue"].sum()
-print(rev_region_group)
+#print(rev_region_group)
 
 sort_region_rev = rev_region_group.sort_values(ascending=False)
-print(sort_region_rev)
+#print(sort_region_rev)
+
+# Monthly Rev
+month_od = sale_file["order_date"].dt.month
+grouping_month_values = sale_file.groupby(month_od)["revenue"].sum()
+print(grouping_month_values)
+
+sort_monthly_rev = grouping_month_values.sort_values(ascending=False)
+print(sort_monthly_rev)
