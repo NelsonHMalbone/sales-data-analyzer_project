@@ -57,7 +57,14 @@ sort_region_rev = rev_region_group.sort_values(ascending=False)
 # Monthly Rev
 month_od = sale_file["order_date"].dt.month
 grouping_month_values = sale_file.groupby(month_od)["revenue"].sum()
-print(grouping_month_values)
+#print(grouping_month_values)
 
 sort_monthly_rev = grouping_month_values.sort_values(ascending=False)
-print(sort_monthly_rev)
+#print(sort_monthly_rev)
+
+# CREATING THE VIS THE CHARTS NOW
+plt.figure(figsize=(12,10))
+plt.title("Total Revenue by Product")
+plt.xlabel("Product")
+plt.ylabel("Revenue")
+plt.show
