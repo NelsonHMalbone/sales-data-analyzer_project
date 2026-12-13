@@ -24,3 +24,11 @@ total_revenue = sale_file["revenue"].sum()
 #calc average_rev
 average_revenue = sale_file["revenue"].mean()
 #print(average_revenue)
+
+# highest and lowest order
+highest_order = sale_file["revenue"].max()
+lowest_order = sale_file["revenue"].min()
+
+print(highest_order)
+print(lowest_order)
+
