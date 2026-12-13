@@ -20,3 +20,7 @@ sale_file["order_date"] = pd.to_datetime(sale_file["order_date"])
 
 total_revenue = sale_file["revenue"].sum()
 #print(total_revenue)
+
+#calc average_rev
+average_revenue = sale_file["revenue"].mean()
+#print(average_revenue)
