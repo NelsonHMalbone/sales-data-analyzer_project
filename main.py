@@ -33,6 +33,9 @@ lowest_order = sale_file["revenue"].min()
 #print(lowest_order)
 
 # rev by product task
-product_rev_grouped = sale_file.groupby("product")["revenue"].sum()
-#print(product_rev_grouped)
+total_rev_product = sale_file.groupby("product")["revenue"].sum()
+#print(total_rev_product)
 
+# sorting values from highest to lowest 
+sort_products_rev = total_rev_product.sort_values(ascending=False)
+print(sort_products_rev)
