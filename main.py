@@ -71,6 +71,9 @@ bar_label_fig = plt.bar(sort_products_rev.index, sort_products_rev.values)
 plt.bar_label(bar_label_fig, fmt=ticker.StrMethodFormatter("${x:,.2f}"))
 plt.xlabel("Product")
 plt.ylabel("Revenue")
+plt.grid(axis="y")
+plt.gca().set_axisbelow(True)
 ax = plt.gca()
 ax.yaxis.set_major_formatter(ticker.StrMethodFormatter("${x:,.2f}"))
+plt.tight_layout
 plt.show
