@@ -7,4 +7,10 @@ sale_file = pd.read_csv("data/sales_data.csv")
 #print(sale_file.head()) # shows first 5 examples
 
 sale_file_shape = sale_file.shape
-print(sale_file_shape) # (300, 8) shows 300 rows and * columns
+#print(sale_file_shape) # (300, 8) shows 300 rows and * columns
+
+# converting sale_file order date to for monthly analysis 
+sale_file["order_date"] = pd.to_datetime(sale_file["order_date"])
+
+# verify conversion 
+print(sale_file.head())
