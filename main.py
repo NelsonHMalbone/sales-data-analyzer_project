@@ -67,7 +67,10 @@ sort_monthly_rev = grouping_month_values.sort_values(ascending=False)
 # sort_products_rev bar chart
 plt.figure(figsize=(12,10))
 plt.title("Total Revenue by Product")
-plt.bar(sort_products_rev.index, sort_products_rev.values)
+bar_label_fig = plt.bar(sort_products_rev.index, sort_products_rev.values)
+plt.bar_label(bar_label_fig, fmt=ticker.StrMethodFormatter("${x:,.2f}"))
 plt.xlabel("Product")
 plt.ylabel("Revenue")
+ax = plt.gca()
+ax.yaxis.set_major_formatter(ticker.StrMethodFormatter("${x:,.2f}"))
 plt.show
