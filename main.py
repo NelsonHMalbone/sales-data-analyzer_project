@@ -4,4 +4,7 @@ import matplotlib.ticker as ticker
 
 # uploading the data file so we can make the charts 
 sale_file = pd.read_csv("data/sales_data.csv")
-print(sale_file.head())
+#print(sale_file.head()) # shows first 5 examples
+
+sale_file_shape = sale_file.shape
+print(sale_file_shape) # (300, 8) shows 300 rows and * columns
