@@ -107,15 +107,22 @@ plt.tight_layout()
 plt.show()
 
 # sort_monthly_rev Bar chart
-plt.figure(figsize=(12,10))
-plt.title("Total Revenue by Month")
-bar_label_fig = plt.bar(sort_monthly_rev.index, sort_monthly_rev.values)
-plt.bar_label(bar_label_fig, fmt=ticker.StrMethodFormatter("${x:,.2f}"))
-plt.xlabel("Month")
-plt.ylabel("Revenue")
+plt.figure(figsize=(10,8))
+plt.title("Monthly Values")
+plt.plot(grouping_month_values.index, grouping_month_values.values, marker="o")
+plt.xlabel("Months")
+plt.xticks([1,2,3,4,5,6,7,8,9,10,11,12],
+           ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"])
+plt.ylabel("Revenue ($)")
+for xx,yy in zip(grouping_month_values.index, grouping_month_values.values):
+    plt.text(xx,
+             yy + 3,
+             f'${yy:,.2f}',
+             ha="left",
+             va="center")
 plt.grid(axis="y")
-plt.gca().set_axisbelow(True)
 ax = plt.gca()
 ax.yaxis.set_major_formatter(ticker.StrMethodFormatter("${x:,.2f}"))
 plt.tight_layout()
 plt.show()
+
