@@ -106,8 +106,8 @@ ax.yaxis.set_major_formatter(ticker.StrMethodFormatter("${x:,.2f}"))
 plt.tight_layout()
 plt.show()
 
-# sort_monthly_rev Bar chart
-plt.figure(figsize=(10,8))
+# sort_monthly_rev Line chart
+plt.figure(figsize=(12,10))
 plt.title("Monthly Values")
 plt.plot(grouping_month_values.index, grouping_month_values.values, marker="o")
 plt.xlabel("Months")
@@ -126,3 +126,23 @@ ax.yaxis.set_major_formatter(ticker.StrMethodFormatter("${x:,.2f}"))
 plt.tight_layout()
 plt.show()
 
+# june office rev by product review date for the month
+date_month_filter = sale_file["order_date"].dt.month
+
+# filter for june product
+filter_product_june = sale_file[(date_month_filter == 6) &
+                                (sale_file["category"] == "Office")]
+print(filter_product_june)
+
+# gather info for month of june
+june_filter_products = filter_product_june.groupby("product")["revenue"].sum().sort_values(ascending=False)
+print(june_filter_products)
+# creating pie chart
+
+plt.figure(figsize=(12,10))
+plt.title("June Product Revenue")
+label_june= june_filter_products.index
+size = june_filter_products.values
+plt.pie(size, labels=label_june, autopct="%1.1f%%")
+plt.tight_layout()
+plt.show()
