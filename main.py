@@ -75,5 +75,5 @@ plt.grid(axis="y")
 plt.gca().set_axisbelow(True)
 ax = plt.gca()
 ax.yaxis.set_major_formatter(ticker.StrMethodFormatter("${x:,.2f}"))
-plt.tight_layout
-plt.show
+plt.tight_layout()
+plt.show()
