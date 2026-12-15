@@ -132,13 +132,13 @@ date_month_filter = sale_file["order_date"].dt.month
 # filter for june product
 filter_product_june = sale_file[(date_month_filter == 6) &
                                 (sale_file["category"] == "Office")]
-print(filter_product_june)
+#print(filter_product_june)
 
 # gather info for month of june
 june_filter_products = filter_product_june.groupby("product")["revenue"].sum().sort_values(ascending=False)
-print(june_filter_products)
-# creating pie chart
+#print(june_filter_products)
 
+# creating pie chart
 plt.figure(figsize=(12,10))
 plt.title("June Product Revenue")
 label_june= june_filter_products.index
