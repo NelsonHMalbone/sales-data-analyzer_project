@@ -76,6 +76,7 @@ plt.gca().set_axisbelow(True)
 ax = plt.gca()
 ax.yaxis.set_major_formatter(ticker.StrMethodFormatter("${x:,.2f}"))
 plt.tight_layout()
+plt.savefig("images/total_revenue_by_product.png")
 plt.show()
 
 # sort_category_rev Bar chart
@@ -90,6 +91,7 @@ plt.gca().set_axisbelow(True)
 ax = plt.gca()
 ax.yaxis.set_major_formatter(ticker.StrMethodFormatter("${x:,.2f}"))
 plt.tight_layout()
+plt.savefig("images/total_revenue_by_category.png")
 plt.show()
 
 # sort_region_rev Bar chart
@@ -104,6 +106,7 @@ plt.gca().set_axisbelow(True)
 ax = plt.gca()
 ax.yaxis.set_major_formatter(ticker.StrMethodFormatter("${x:,.2f}"))
 plt.tight_layout()
+plt.savefig("images/total_revenue_by_region.png")
 plt.show()
 
 # sort_monthly_rev Line chart
@@ -124,6 +127,7 @@ plt.grid(axis="y")
 ax = plt.gca()
 ax.yaxis.set_major_formatter(ticker.StrMethodFormatter("${x:,.2f}"))
 plt.tight_layout()
+plt.savefig("images/monthly_values.png")
 plt.show()
 
 # june office rev by product review date for the month
@@ -145,4 +149,5 @@ label_june= june_filter_products.index
 size = june_filter_products.values
 plt.pie(size, labels=label_june, autopct="%1.1f%%")
 plt.tight_layout()
+plt.savefig("images/june_product_revenue.png")
 plt.show()
