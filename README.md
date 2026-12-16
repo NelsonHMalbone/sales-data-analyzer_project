@@ -79,3 +79,42 @@ The project includes five visualizations created using Matplotlib to help commun
 4. **Monthly Revenue** – Displays revenue trends throughout the year and highlights the highest and lowest revenue months.
 5. **June Office Revenue by Product** – A pie chart showing each product's contribution to June Office revenue.
 
+## How to Run
+
+1. Clone this repository to your local machine.
+2. Open the project folder in your code editor.
+3. Install the required Python libraries:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Run the project:
+
+   ```bash
+   python main.py
+   ```
+
+The program will load the sales dataset, perform the analysis, display the results, and generate the visualizations.
+
+## Project Structure
+
+
+sales-data-analyzer/
+│
+├── data/
+│   └── sales_data.csv
+│
+├── notebooks/
+│   └── sales_data_exploration.ipynb
+│
+├── main.py
+├── README.md
+└── requirements.txt
+```
+
+- **data/** – Contains the sales dataset.
+- **notebooks/** – Contains the Jupyter Notebook used for exploration and analysis.
+- **main.py** – Main Python script that performs the analysis and generates visualizations.
+- **README.md** – Project documentation.
+- **requirements.txt** – Lists the Python libraries required to run the project.
