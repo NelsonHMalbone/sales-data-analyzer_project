@@ -1,5 +1,3 @@
-# sales-data-analyzer_project
-
 # Sales Data Analyzer
 
 ## Project Overview
