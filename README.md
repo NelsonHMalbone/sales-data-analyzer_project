@@ -79,6 +79,14 @@ The project includes five visualizations created using Matplotlib to help commun
 4. **Monthly Revenue** – Displays revenue trends throughout the year and highlights the highest and lowest revenue months.
 5. **June Office Revenue by Product** – A pie chart showing each product's contribution to June Office revenue.
 
+### Total Revenue by Product
+
+![Total Revenue by Product](images/total_revenue_by_product.png)
+![Total Revenue by Category](images/total_revenue_by_category.png)
+![Total Revenue by Region](images/total_revenue_by_region.png)
+![Monthly Values](images/monthly_values.png)
+![June Product Revenue](images/june_product_revenue.png)
+
 ## How to Run
 
 1. Clone this repository to your local machine.
